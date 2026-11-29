@@ -42,7 +42,7 @@ npx codepulse .
 | **字幕 / 视频** | [bili-subtitle-universal](https://github.com/huanweide/bili-subtitle-universal) · [bili-subtitle-extractor](https://github.com/huanweide/bili-subtitle-extractor)（Python CLI 版）· [live-subtitle](https://github.com/huanweide/live-subtitle)（Windows 实时中文字幕）· [video-brief](https://github.com/huanweide/video-brief) |
 | **AI 写作 / 学习** | [novel-smith](https://github.com/huanweide/novel-smith) · [book-dissector](https://github.com/huanweide/book-dissector)（通用书籍结构化拆解）· [prompt-refiner](https://github.com/huanweide/prompt-refiner)（口语变提示词，零 Key） |
 | **学习 / 校园** | [review-library](https://github.com/huanweide/review-library)（离线复习资料系统）· [tust-classroom](https://github.com/huanweide/tust-classroom)（高校空闲教室查询框架）· [zhihuishu-helper](https://github.com/huanweide/zhihuishu-helper) |
-| **小工具** | [jpath](https://github.com/huanweide/jpath)（jq 轻量替代）· [pagext](https://github.com/huanweide/pagext)（网页正文提取）· [recall-cli](https://github.com/huanweide/recall-cli)（命令历史补全）· [floatsnip](https://github.com/huanweide/floatsnip)（悬浮球快贴）· [track-capped](https://github.com/huanweide/track-capped) · [forge-safeguard](https://github.com/huanweide/forge-safeguard-20260812) |
+| **小工具** | [jpath](https://github.com/huanweide/jpath)（jq 轻量替代）· [pagext](https://github.com/huanweide/pagext)（网页正文提取）· [recall-cli](https://github.com/huanweide/recall-cli)（命令历史补全）· [floatsnip](https://github.com/huanweide/floatsnip)（悬浮球快贴）· [track-capped](https://github.com/huanweide/huanweide) · [forge-safeguard](https://github.com/huanweide/forge-safeguard-20260812) |
 | **专题站** | [tech-news-hub](https://github.com/huanweide/tech-news-hub)（零成本科技周刊生成器）· [vibe-knowledge-film](https://github.com/huanweide/vibe-knowledge-film)（知识短片生产系统） |
 
 ---
