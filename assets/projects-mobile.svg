@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="506" viewBox="0 0 540 506" role="img" aria-label="Public projects and primary languages | January 2027">
+<title>Public projects and primary languages | January 2027</title>
+<rect x="0" y="0" width="540" height="246" rx="22" fill="#e3effe" stroke="none"/>
+<rect x="0" y="256" width="540" height="246" rx="22" fill="#eef5fe" stroke="none"/>
+<text x="32" y="48" fill="#162f4e" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" text-anchor="start">Public projects</text>
+<text x="510" y="46" fill="#175fa9" font-family="Consolas, 'Liberation Mono', monospace" font-size="18" font-weight="700" text-anchor="end">JAN 2027</text>
+<text x="31" y="132" fill="#175fa9" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="700" text-anchor="start">30</text>
+<text x="32" y="168" fill="#4b6682" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="400" text-anchor="start">Repositories</text>
+<text x="294" y="132" fill="#175fa9" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="700" text-anchor="start">63</text>
+<text x="296" y="168" fill="#4b6682" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="400" text-anchor="start">Stars received</text>
+<rect x="253" y="84" width="2" height="85" rx="1" fill="#bdd3ed" stroke="none"/>
+<text x="32" y="216" fill="#4b6682" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start">Excludes forks and this profile repository.</text>
+<text x="32" y="304" fill="#162f4e" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" text-anchor="start">Primary languages</text>
+<text x="510" y="302" fill="#175fa9" font-family="Consolas, 'Liberation Mono', monospace" font-size="18" font-weight="700" text-anchor="end">BY REPO</text>
+<clipPath id="bar"><rect x="32" y="332" width="476" height="17" rx="8" fill="white" stroke="none"/></clipPath>
+<g clip-path="url(#bar)">
+<rect x="32" y="332" width="285.6" height="17" rx="0" fill="#246dbf" stroke="none"/>
+<rect x="317.6" y="332" width="126.933" height="17" rx="0" fill="#e79339" stroke="none"/>
+<rect x="444.533" y="332" width="31.733" height="17" rx="0" fill="#16a89d" stroke="none"/>
+<rect x="476.266" y="332" width="15.867" height="17" rx="0" fill="#906cd4" stroke="none"/>
+<rect x="492.133" y="332" width="15.867" height="17" rx="0" fill="#587490" stroke="none"/>
+</g>
+<circle cx="40" cy="383" r="7" fill="#246dbf"/>
+<text x="58" y="390" fill="#162f4e" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start">JavaScript</text>
+<text x="239" y="390" fill="#175fa9" font-family="Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="700" text-anchor="end">18</text>
+<circle cx="295" cy="383" r="7" fill="#e79339"/>
+<text x="313" y="390" fill="#162f4e" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start">Python</text>
+<text x="494" y="390" fill="#175fa9" font-family="Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="700" text-anchor="end">8</text>
+<circle cx="40" cy="422" r="7" fill="#16a89d"/>
+<text x="58" y="429" fill="#162f4e" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start">TypeScript</text>
+<text x="239" y="429" fill="#175fa9" font-family="Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="700" text-anchor="end">2</text>
+<circle cx="295" cy="422" r="7" fill="#906cd4"/>
+<text x="313" y="429" fill="#162f4e" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start">HTML</text>
+<text x="494" y="429" fill="#175fa9" font-family="Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="700" text-anchor="end">1</text>
+<circle cx="40" cy="461" r="7" fill="#587490"/>
+<text x="58" y="468" fill="#162f4e" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start">PowerShell</text>
+<text x="239" y="468" fill="#175fa9" font-family="Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="700" text-anchor="end">1</text>
+</svg>

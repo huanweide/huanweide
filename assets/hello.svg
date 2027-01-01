@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="416" viewBox="0 0 1120 416" role="img" aria-label="ReTri | Local-first tools for AI agents and interactive fiction">
+<title>ReTri | Local-first tools for AI agents and interactive fiction</title>
+<defs>
+  <linearGradient id="ice" x1="0" y1="0" x2="1" y2="0.8"><stop stop-color="#dfedff"/><stop offset="1" stop-color="#f6faff"/></linearGradient>
+  <pattern id="dots" x="0" y="0" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.35" fill="#8ab0db"/></pattern>
+</defs>
+<rect x="0" y="0" width="1120" height="416" rx="26" fill="url(#ice)" stroke="none"/>
+<g opacity=".40"><rect x="932" y="16" width="166" height="110" rx="12" fill="url(#dots)" stroke="none"/></g>
+<text x="62" y="77" fill="#175fa9" font-family="Consolas, 'Liberation Mono', monospace" font-size="25" font-weight="700" text-anchor="start">$ whoami</text>
+<text x="58" y="159" fill="#162f4e" font-family="Arial, Helvetica, sans-serif" font-size="68" font-weight="700" text-anchor="start">Hi there,</text>
+<text x="58" y="232" fill="#162f4e" font-family="Arial, Helvetica, sans-serif" font-size="68" font-weight="700" text-anchor="start">I’m</text>
+<text x="186" y="232" fill="#175fa9" font-family="Arial, Helvetica, sans-serif" font-size="68" font-weight="700" text-anchor="start">ReTri.</text>
+<text x="62" y="309" fill="#4b6682" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" text-anchor="start">I build local-first tools.</text>
+<text x="63" y="356" fill="#175fa9" font-family="Consolas, 'Liberation Mono', monospace" font-size="23" font-weight="700" text-anchor="start">AI agents + interactive fiction</text>
+<rect x="588" y="66" width="474" height="296" rx="22" fill="#cadff3" stroke="none"/>
+<rect x="582" y="57" width="474" height="296" rx="22" fill="#ffffff" stroke="#bed6ed"/>
+<circle cx="612" cy="88" r="7" fill="#ff6a61"/>
+<circle cx="636" cy="88" r="7" fill="#ffbf48"/>
+<circle cx="660" cy="88" r="7" fill="#30c979"/>
+<text x="691" y="95" fill="#4b6682" font-family="Consolas, 'Liberation Mono', monospace" font-size="20" font-weight="400" text-anchor="start">retri.ts</text>
+<path d="M583 117h472" stroke="#e4eef9" stroke-width="2"/>
+<text x="606" y="163" fill="#758da6" font-family="Consolas, 'Liberation Mono', monospace" font-size="18" font-weight="400" text-anchor="start">1</text>
+<text x="642" y="163" font-size="23" font-family="Consolas, 'Liberation Mono', monospace" xml:space="preserve"><tspan fill="#7847b2">const&#160;</tspan><tspan fill="#175fa9">retri</tspan><tspan fill="#162f4e">&#160;=&#160;{</tspan></text>
+<text x="606" y="200" fill="#758da6" font-family="Consolas, 'Liberation Mono', monospace" font-size="18" font-weight="400" text-anchor="start">2</text>
+<text x="642" y="200" font-size="23" font-family="Consolas, 'Liberation Mono', monospace" xml:space="preserve"><tspan fill="#162f4e">&#160;&#160;handle</tspan><tspan fill="#4b6682">:&#160;</tspan><tspan fill="#00725f">&quot;@huanweide&quot;</tspan><tspan fill="#162f4e">,</tspan></text>
+<text x="606" y="237" fill="#758da6" font-family="Consolas, 'Liberation Mono', monospace" font-size="18" font-weight="400" text-anchor="start">3</text>
+<text x="642" y="237" font-size="23" font-family="Consolas, 'Liberation Mono', monospace" xml:space="preserve"><tspan fill="#162f4e">&#160;&#160;canvas</tspan><tspan fill="#4b6682">:&#160;</tspan><tspan fill="#00725f">&quot;Agent&#160;Studio&quot;</tspan><tspan fill="#162f4e">,</tspan></text>
+<text x="606" y="274" fill="#758da6" font-family="Consolas, 'Liberation Mono', monospace" font-size="18" font-weight="400" text-anchor="start">4</text>
+<text x="642" y="274" font-size="23" font-family="Consolas, 'Liberation Mono', monospace" xml:space="preserve"><tspan fill="#162f4e">&#160;&#160;fiction</tspan><tspan fill="#4b6682">:&#160;</tspan><tspan fill="#00725f">&quot;Storyloom&quot;</tspan></text>
+<text x="606" y="311" fill="#758da6" font-family="Consolas, 'Liberation Mono', monospace" font-size="18" font-weight="400" text-anchor="start">5</text>
+<text x="642" y="311" font-size="23" font-family="Consolas, 'Liberation Mono', monospace" xml:space="preserve"><tspan fill="#162f4e">}</tspan></text>
+<rect x="662" y="291" width="3" height="25" rx="1" fill="#3982c5" stroke="none"/>
+</svg>

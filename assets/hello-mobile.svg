@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="534" viewBox="0 0 540 534" role="img" aria-label="ReTri | Local-first tools for AI agents and interactive fiction">
+<title>ReTri | Local-first tools for AI agents and interactive fiction</title>
+<defs>
+  <linearGradient id="ice" x1="0" y1="0" x2="1" y2="0.8"><stop stop-color="#dfedff"/><stop offset="1" stop-color="#f6faff"/></linearGradient>
+  <pattern id="dots" x="0" y="0" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.35" fill="#8ab0db"/></pattern>
+</defs>
+<rect x="0" y="0" width="540" height="534" rx="26" fill="url(#ice)" stroke="none"/>
+<g opacity=".40"><rect x="352" y="16" width="166" height="110" rx="12" fill="url(#dots)" stroke="none"/></g>
+<text x="34" y="49" fill="#175fa9" font-family="Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="700" text-anchor="start">$ whoami</text>
+<text x="34" y="115" fill="#162f4e" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="700" text-anchor="start">Hi, I’m</text>
+<text x="202" y="115" fill="#175fa9" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="700" text-anchor="start">ReTri.</text>
+<text x="34" y="164" fill="#4b6682" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" text-anchor="start">I build local-first tools.</text>
+<text x="34" y="203" fill="#175fa9" font-family="Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="700" text-anchor="start">AI agents + interactive fiction</text>
+<rect x="36" y="245" width="476" height="264" rx="22" fill="#cadff3" stroke="none"/>
+<rect x="30" y="236" width="476" height="264" rx="22" fill="#ffffff" stroke="#bed6ed"/>
+<circle cx="60" cy="267" r="7" fill="#ff6a61"/>
+<circle cx="84" cy="267" r="7" fill="#ffbf48"/>
+<circle cx="108" cy="267" r="7" fill="#30c979"/>
+<text x="139" y="274" fill="#4b6682" font-family="Consolas, 'Liberation Mono', monospace" font-size="20" font-weight="400" text-anchor="start">retri.ts</text>
+<path d="M31 296h474" stroke="#e4eef9" stroke-width="2"/>
+<text x="54" y="333" fill="#758da6" font-family="Consolas, 'Liberation Mono', monospace" font-size="18" font-weight="400" text-anchor="start">1</text>
+<text x="90" y="333" font-size="23" font-family="Consolas, 'Liberation Mono', monospace" xml:space="preserve"><tspan fill="#7847b2">const&#160;</tspan><tspan fill="#175fa9">retri</tspan><tspan fill="#162f4e">&#160;=&#160;{</tspan></text>
+<text x="54" y="367" fill="#758da6" font-family="Consolas, 'Liberation Mono', monospace" font-size="18" font-weight="400" text-anchor="start">2</text>
+<text x="90" y="367" font-size="23" font-family="Consolas, 'Liberation Mono', monospace" xml:space="preserve"><tspan fill="#162f4e">&#160;&#160;handle</tspan><tspan fill="#4b6682">:&#160;</tspan><tspan fill="#00725f">&quot;@huanweide&quot;</tspan><tspan fill="#162f4e">,</tspan></text>
+<text x="54" y="401" fill="#758da6" font-family="Consolas, 'Liberation Mono', monospace" font-size="18" font-weight="400" text-anchor="start">3</text>
+<text x="90" y="401" font-size="23" font-family="Consolas, 'Liberation Mono', monospace" xml:space="preserve"><tspan fill="#162f4e">&#160;&#160;canvas</tspan><tspan fill="#4b6682">:&#160;</tspan><tspan fill="#00725f">&quot;Agent&#160;Studio&quot;</tspan><tspan fill="#162f4e">,</tspan></text>
+<text x="54" y="435" fill="#758da6" font-family="Consolas, 'Liberation Mono', monospace" font-size="18" font-weight="400" text-anchor="start">4</text>
+<text x="90" y="435" font-size="23" font-family="Consolas, 'Liberation Mono', monospace" xml:space="preserve"><tspan fill="#162f4e">&#160;&#160;fiction</tspan><tspan fill="#4b6682">:&#160;</tspan><tspan fill="#00725f">&quot;Storyloom&quot;</tspan></text>
+<text x="54" y="469" fill="#758da6" font-family="Consolas, 'Liberation Mono', monospace" font-size="18" font-weight="400" text-anchor="start">5</text>
+<text x="90" y="469" font-size="23" font-family="Consolas, 'Liberation Mono', monospace" xml:space="preserve"><tspan fill="#162f4e">}</tspan></text>
+<rect x="110" y="449" width="3" height="25" rx="1" fill="#3982c5" stroke="none"/>
+</svg>
